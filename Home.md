@@ -1,7 +1,7 @@
 # Arduino-Tutorial wiki
 Arduino is mainly composed of two parts: 
 * **Hardware** 
-* **software**.
+* **Software**.
 
 The hardware is an Arduino board which contains a **microcontroller**.
 
